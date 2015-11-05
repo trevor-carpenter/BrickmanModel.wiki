@@ -1,6 +1,6 @@
 Welcome to the BrickmanModel wiki!
 
-# Usage
+##  Usage
 After downloading the matlab source place the top level directory and sub-directories onto the matlab path. The folder BrickmanModelDrivers contains a script BrickmanModelDriver.m. The script contains the standard set up of the model as given in (1). To run the model type 
 `BrickmanModelDriver`
 at the matlab command line.
@@ -23,5 +23,5 @@ options = [];
 ```
 The functions used in the calculations are in the BrickmanModelFunctions directory.
 
-# References
+## References
 (1) Manual of recommended practices for modelling physical – biological interactions during fish early life. pg 9-16 ICES COOPERATIVE RESEARCH REPORT N0.295
