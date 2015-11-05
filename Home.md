@@ -1,4 +1,4 @@
-Welcome to the BrickmanModel wiki!
+# Welcome to the BrickmanModel wiki!
 
 ##  Usage
 After downloading the matlab source place the top level directory and sub-directories onto the matlab path. The folder BrickmanModelDrivers contains a script BrickmanModelDriver.m. The script contains the standard set up of the model as given in (1). To run the model type 
