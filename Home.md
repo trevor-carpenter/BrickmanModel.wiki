@@ -8,7 +8,7 @@ Running BrickmanModelDriver will create a struct in the workspace brickmanModel 
 `help BrickmanModelHelper`
 at the matlab command line for more details.
 
-BrickmanModelDriver is currently set to use ode45 to obtain particle positions this can be altered by removing the comments for the desired method and commenting the **two** lines for ode45. For example to use the Euler method:
+BrickmanModelDriver is currently set to use ode45 to obtain particle positions. This can be altered by removing the comments for the desired method and commenting the **two** lines for ode45. For example to use the Euler method:
 
 ```Matlab
 %solution method (uncomment PAIRS as required)
