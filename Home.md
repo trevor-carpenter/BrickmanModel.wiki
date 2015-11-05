@@ -11,14 +11,18 @@ at the matlab command line for more details.
 BrickmanModelDriver is currently set to use ode45 to obtain particle positions. This can be altered by removing the comments for the desired method and commenting the **two** lines for ode45. For example to use the Euler method:
 
 ```Matlab
-%solution method (uncomment PAIRS as required)
-method='EULER'; %Euler method
+%%solution method (uncomment PAIRS as required)
+
+%%Euler method
+method='EULER';
 options = [];
 
-%method='RK4'; %fixed Runge-Kutta 4
+%%fixed Runge-Kutta 4
+%method='RK4'; 
 %options = [];
 
-%method='ODE45'; %adaptive Runge-Kutta 4
+%%adaptive Runge-Kutta 4
+%method='ODE45'; 
 %options = odeset('RelTol',1e-4,'AbsTol',[1e-4 1e-4]);
 ```
 The functions used in the calculations are in the BrickmanModelFunctions directory.
